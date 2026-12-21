@@ -1,4 +1,5 @@
-/* Beeshmoo site: same look as the app. Navy header with a wave edge, sand page, paper cards, coral accent. */
+/* Beeshmoo site: same look as the app. Navy header with a wave edge, sand page, paper cards, coral accent.
+   The logo is the bee taking a dip in a glass of milk (mark.svg; favicon.svg is the app icon). */
 :root {
   --ink: #10222E; --bg: #F4F1EA; --deep: #10222E; --on-deep: #F4F1EA;
   --coral: #B5502A; --coral-fill: #B5502A; --teal: #1F6B6B; --teal-soft: #E1EDEB;
@@ -53,11 +54,11 @@ a { color: var(--teal); text-underline-offset: 3px; }
 .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand {
   display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
-  font-family: var(--display); font-size: 28px; font-weight: 600; letter-spacing: -0.01em; color: var(--on-deep);
-  font-variation-settings: "SOFT" 100;
+  font-family: var(--display); font-size: 30px; font-weight: 800; letter-spacing: -0.01em; color: var(--on-deep);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
 }
-.logo-a { stroke: var(--on-deep); }
-.logo-b { stroke: var(--coral); }
+/* The logo keeps its own colors: it always sits on navy. */
+.brand-mark { display: block; flex: none; width: 28px; height: 46px; margin: -8px 0 -6px; }
 .nav-link { color: var(--on-deep-muted); text-decoration: none; font-weight: 500; font-size: 16px; padding: 10px 0; }
 .nav-link:hover { color: var(--on-deep); }
 
@@ -91,9 +92,8 @@ a { color: var(--teal); text-underline-offset: 3px; }
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='8' viewBox='0 0 56 11'%3E%3Cpath d='M0 6c7-5 14 5 28 0s21-5 28 0v5H0z'/%3E%3C/svg%3E") repeat-x left bottom / 40px 8px;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='8' viewBox='0 0 56 11'%3E%3Cpath d='M0 6c7-5 14 5 28 0s21-5 28 0v5H0z'/%3E%3C/svg%3E") repeat-x left bottom / 40px 8px;
 }
-.ph-top .logo-a { stroke: #F4F1EA; }
-.ph-top .logo-b { stroke: #B5502A; }
-.ph-brand { display: inline-flex; align-items: center; gap: 7px; font-family: var(--display); font-weight: 600; font-size: 19px; font-variation-settings: "SOFT" 100; }
+.ph-mark { display: block; flex: none; width: 15px; height: 24px; margin: -5px 0 -3px; }
+.ph-brand { display: inline-flex; align-items: center; gap: 7px; font-family: var(--display); font-weight: 800; font-size: 19px; font-variation-settings: "SOFT" 100, "WONK" 1; }
 .ph-body { padding: 14px 12px; display: flex; flex-direction: column; gap: 8px; }
 .ph-h { font-family: var(--display); font-weight: 600; font-size: 15px; margin: 4px 4px 0; }
 .ph-card { background: #FFFDF8; border: 1px solid #E2DCCF; border-radius: 12px; padding: 4px 10px; }
@@ -155,8 +155,8 @@ a { color: var(--teal); text-underline-offset: 3px; }
 /* Footer */
 .foot { border-top: 1px solid var(--line); padding-block: 32px calc(40px + env(safe-area-inset-bottom)); color: var(--muted); font-size: 15px; }
 .foot-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
-.brand-sm { font-size: 20px; color: var(--ink); gap: 8px; }
-.brand-sm .logo-a { stroke: var(--ink); }
+.brand-sm { font-size: 21px; color: var(--ink); gap: 9px; }
+.brand-icon { display: block; flex: none; width: 28px; height: 28px; }
 .foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .foot-copy { width: 100%; }
 
